@@ -60,8 +60,6 @@ java.lang.System.out.println(
 
 ## [TypeScript](https://github.com/mihaifm/linq#typescript)
 
-## [Deno](https://github.com/mihaifm/linq#deno)
-
 ## [Browser](https://github.com/mihaifm/linq#browser)
 
 # Credits
